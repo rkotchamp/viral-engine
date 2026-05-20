@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viral Engine"
+  short_description: "Research niche social feeds and produce content briefs."
+  default_prompt: "Use Viral Engine to research a niche feed, collect relevant posts, and produce a daily content brief."

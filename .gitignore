@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+logs/
+reports/
+*.local.json
+*.local.yaml
+
